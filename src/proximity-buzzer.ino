@@ -32,4 +32,4 @@ void loop()
             delay(map(distancia, 2, 20, 50, 600));
         }
     }
-}
+}// Performance optimizations
